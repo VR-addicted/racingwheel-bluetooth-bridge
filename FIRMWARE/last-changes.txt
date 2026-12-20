@@ -1,0 +1,6 @@
+2026-12-20 07:38:14 | v0.1.0-b57 | Local firmware build #57 (no Git repository attached)
+2026-12-20 07:35:44 | v0.1.0-b57 | Standardized FIRMWARE bundle with platform-info.txt & partition-table.bin
+2026-10-04 01:44:26 | v0.1.0-b57 | Verified 64-byte Interrupt-OUT EP1 Center-Spring FFB & /springkill free-wheel reset
+2026-09-26 22:18:10 | v0.1.0-b46 | Fixed 180-deg thumbstick scaling multiplier (5.0x) while keeping true physical deg telemetry
+2026-09-20 18:05:00 | v0.1.0-b40 | Dual-service NimBLE HOGP Gamepad (0x1812) + C&C GATT profile & version sync (Opcode 0x06)
+2026-09-12 14:30:00 | v0.1.0-b28 | Logitech G29 Native Mode USB-Host unlock (900 deg steering + separate clutch/brake/throttle)

@@ -1,0 +1,142 @@
+{
+  "schema": "pbwz-platform-info-v1",
+  "projectId": "g29-bridge",
+  "name": "G29 Bluetooth Bridge",
+  "summary": "Logitech G29 USB wheel to wireless Bluetooth HID / Quest & PC bridge",
+  "githubUrl": "https://github.com/VR-addicted/racingwheel-bluetooth-bridge",
+  "framework": "esp-idf",
+  "buildNumber": 57,
+  "version": "v0.1.0-b57",
+  "versionSemantic": "0.1.0+57",
+  "updatedAt": "2026-12-20T06:38:14Z",
+  "buildDate": "2026-12-20",
+  "lastChange": "2026-12-20 07:38:14 | v0.1.0-b57 | Local firmware build #57 (no Git repository attached)",
+  "hardware": {
+    "chipId": "ESP32-S3",
+    "shortChip": "ESP32-S3 / BLE",
+    "arch": "USB Host HID -> BLE Gamepad Bridge • Force-Feedback & Pedal Mapping",
+    "cpuArch": "Xtensa LX7 Dual-Core",
+    "cpuFreqMhz": 240,
+    "ramRequirement": "512 KB Internal SRAM (16MB Flash Dual-OTA + LittleFS)",
+    "psramRequired": false,
+    "psramMode": "none",
+    "psramSpeedMhz": 0,
+    "imu": "Steering Axis 16-Bit + Shifter + 64B Interrupt-OUT FFB",
+    "bridge": "USB-OTG Host -> Dual-Mode NimBLE HOGP + C&C GATT"
+  },
+  "flash": {
+    "defaultBaud": 921600,
+    "flashSize": "16MB",
+    "flashMode": "dio",
+    "flashFreq": "80m",
+    "bootloaderOffset": "0x0",
+    "partitionTableOffset": "0x8000",
+    "appOffset": "0x20000",
+    "storageOffset": "0x620000",
+    "customPartitionTable": true,
+    "keepUserDataOffsets": [
+      "0x9000"
+    ],
+    "totalBundleSizeKB": 745,
+    "totalBundleSizeFormatted": "745 KB",
+    "files": {
+      "bootloader": {
+        "name": "bootloader.bin",
+        "path": "FIRMWARE/bootloader.bin",
+        "offset": "0x0",
+        "sizeBytes": 21616,
+        "sizeKB": 21,
+        "present": true,
+        "md5": "d522eb0d1223311f82b499f7688c939e"
+      },
+      "partitionTable": {
+        "name": "partition-table.bin",
+        "path": "FIRMWARE/partition-table.bin",
+        "offset": "0x8000",
+        "sizeBytes": 3072,
+        "sizeKB": 3,
+        "present": true,
+        "md5": "de0667a29dd13eebea6dbf820c0ecf53"
+      },
+      "firmware": {
+        "name": "firmware.bin",
+        "path": "FIRMWARE/firmware.bin",
+        "offset": "0x20000",
+        "sizeBytes": 738656,
+        "sizeKB": 721,
+        "present": true,
+        "md5": "49683f77ac61aef72ab724b612433071"
+      },
+      "storage": {
+        "name": "storage.bin",
+        "path": "FIRMWARE/storage.bin",
+        "offset": "0x620000",
+        "sizeBytes": 0,
+        "sizeKB": 0,
+        "present": false,
+        "md5": ""
+      }
+    },
+    "partitions": [
+      {
+        "name": "bootloader.bin",
+        "offset": "0x0",
+        "sizeKB": 21
+      },
+      {
+        "name": "partition-table.bin",
+        "offset": "0x8000",
+        "sizeKB": 3
+      },
+      {
+        "name": "firmware.bin",
+        "offset": "0x20000",
+        "sizeKB": 721
+      }
+    ],
+    "partitionTableMap": [
+      {
+        "name": "nvs",
+        "type": "data",
+        "subtype": "nvs",
+        "offset": "0x9000",
+        "sizeKB": 24
+      },
+      {
+        "name": "otadata",
+        "type": "data",
+        "subtype": "ota",
+        "offset": "0xf000",
+        "sizeKB": 8
+      },
+      {
+        "name": "phy_init",
+        "type": "data",
+        "subtype": "phy",
+        "offset": "0x11000",
+        "sizeKB": 4
+      },
+      {
+        "name": "ota_0",
+        "type": "app",
+        "subtype": "ota_0",
+        "offset": "0x20000",
+        "sizeKB": 3072
+      },
+      {
+        "name": "ota_1",
+        "type": "app",
+        "subtype": "ota_1",
+        "offset": "0x320000",
+        "sizeKB": 3072
+      },
+      {
+        "name": "storage",
+        "type": "data",
+        "subtype": "littlefs",
+        "offset": "0x620000",
+        "sizeKB": 10112
+      }
+    ]
+  }
+}
