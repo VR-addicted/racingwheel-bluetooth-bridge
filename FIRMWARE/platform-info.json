@@ -8,9 +8,9 @@
   "buildNumber": 57,
   "version": "v0.1.0-b57",
   "versionSemantic": "0.1.0+57",
-  "updatedAt": "2026-12-20T06:38:14Z",
-  "buildDate": "2026-12-20",
-  "lastChange": "2026-12-20 07:38:14 | v0.1.0-b57 | Local firmware build #57 (no Git repository attached)",
+  "updatedAt": "2026-12-21T03:10:39Z",
+  "buildDate": "2026-12-21",
+  "lastChange": "2026-12-21 04:10:39 | v0.1.0-b57 | Local firmware build #57 (no Git repository attached)",
   "hardware": {
     "chipId": "ESP32-S3",
     "shortChip": "ESP32-S3 / BLE",
